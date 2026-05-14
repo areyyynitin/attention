@@ -1,4 +1,4 @@
-import { prisma } from '@repo/db/prisma';
+
 import express from 'express'
 
 const app = express()
@@ -12,7 +12,7 @@ app.post('/signp' ,async (req,res) => {
     }
 
     try {
-        await prisma.user.create({
+        await .user.create({
             data:{
                 email:email,
                 name:name
